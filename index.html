@@ -1,0 +1,56 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chromora</title>
+    <link rel="stylesheet" href="while.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="header">
+        <div class="title">
+          <span class="logo">🃏</span>
+          <div>Chromora — <span style="opacity: 0.9">Pair Match</span></div>
+        </div>
+        <div class="color-switch">
+          <span
+            class="dot red"
+            data-bg="#1a0b0b"
+            data-accent="#ef4444"
+            data-grad1="#3b0d0d55"
+            data-grad2="#7f1d1d55"
+          ></span>
+
+          <span
+            class="dot yellow"
+            data-bg="#1a1a0f"
+            data-accent="#facc15"
+            data-grad1="#3b3b0d55"
+            data-grad2="#854d0e55"
+          ></span>
+
+          <span
+            class="dot green"
+            data-bg="#001a0f"
+            data-accent="#22c55e"
+            data-grad1="#0d3b1e55"
+            data-grad2="#0d854d55"
+          ></span>
+        </div>
+
+        <div class="stats">
+          <span class="pill">⏱️ <strong id="time">00:00</strong></span>
+          <span class="pill">🌀 Gerakan: <strong id="moves">0</strong></span>
+          <span class="pill">🏆 Terbaik: <strong id="best">—</strong></span>
+        </div>
+        <div class="actions">
+          <button class="btn primary" id="restartBtn">Mulai Ulang</button>
+          <button class="btn" id="swapBtn">Ganti Icon</button>
+        </div>
+      </div>
+
+      <div id="grid" class="grid" aria-label="papan permainan"></div>
+    </div>
+    <script src="java.js"></script>
+  </body>
+</html>
